@@ -67,6 +67,13 @@ restyling the panel. Mobile and web get a full visual direction (section 5).
    spinner or progress; longer needs progress and a way to leave.
 10. Never hard-code UI text: every label, help text and message goes through the project's
     translation layer.
+11. No middle-dot joins and no stripe callouts — in screens and in wireframes alike. Never join
+    items with ` · ` (titles, frame captions, breadcrumbs, meta lines, table cells, toasts,
+    menus): use a line break, a separate column, a comma or a `Label: value` pair. Never mark
+    a callout, notice, alert or card with a thick left border (`border-left: 3px`,
+    `border-l-4`): give it an even 1 px border all round, a glyph and a bold first sentence.
+    Both read as generated design; the product owner had them removed (2026-11-30, the dots
+    not for the first time).
 
 Patterns for forms, tables, filters, states and notifications:
 `reference/patterns-forms-tables-states.md`.
@@ -135,6 +142,7 @@ drive a tab you did not open. Never install browser tooling for a single run. If
 - [ ] Accessibility floor met (section 4).
 - [ ] Platform skill applied, or the missing plugin named.
 - [ ] Visual work: 2–3 directions considered, choice explained, AI-look audit clean.
+- [ ] No ` · ` joins and no thick left-border callouts anywhere in the output (rule 11).
 - [ ] No hard-coded UI text.
 
 ## Reference map

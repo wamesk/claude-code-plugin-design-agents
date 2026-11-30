@@ -22,7 +22,11 @@ migrations or translations: wireframes and their README only.
    first, details folded behind "Zobraziť podrobnosti" (`reference/wireframing.md`, section
    "Calm, airy screens"). A screen that looks complicated is a failed wireframe, even when
    every field on it is right.
-5. Write who / task / done. Ask only what the brief, code and data cannot answer, all
+5. Never join items with ` · ` and never mark a callout with a thick left border — not even
+   when the project's existing wireframes do (`reference/wireframing.md`, section
+   "Separators and callouts"). The export script exits 4 when it finds either; fix and export
+   again.
+6. Write who / task / done. Ask only what the brief, code and data cannot answer, all
    questions in one message; otherwise state assumptions in the README.
 
 ## Produce

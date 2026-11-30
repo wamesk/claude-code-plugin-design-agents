@@ -5,6 +5,24 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] - 2026-11-30
+
+### Changed
+
+- **No middle-dot joins and no stripe callouts.** New design rule 11 in `wame-ui-ux/SKILL.md`
+  and a pre-finish checklist item: never join items with ` · ` and never mark a callout,
+  notice or card with a thick left border, in screens and wireframes alike. New section
+  "Separators and callouts" in `reference/wireframing.md` with the replacements (line break,
+  comma, `Label: value`, a real list; an even 1 px border all round), a rule not to copy
+  either habit from a project's older wireframes, and a checklist item. The "Krok X z N"
+  example no longer uses a dot. The AI-look check on wireframes now always includes both
+  items, and `reference/ai-design-tells.md` marks them as hard bans. Reason: the product owner
+  had both removed from a finished set, the dots not for the first time; the rule existed only
+  in the tells list, which the wireframe check skipped.
+- **The export script enforces it.** `scripts/wireframe-png.sh` still writes the PNG, then
+  lists every middle dot (also `&middot;`, `&#183;`) and every left border of 2 px or more in
+  the HTML on stderr and exits 4. The `wireframer` agent fixes and exports again.
+
 ## [1.1.0] - 2026-11-02
 
 ### Changed

@@ -40,7 +40,8 @@ primary, danger, success, warning, focus) and use the accent sparingly so it mea
 - An eyebrow label above every heading: tiny ALL CAPS, wide tracking, often monospace
   ("FEATURES", "— 01 —", "HOW IT WORKS").
 - One word of a headline in a different colour, italic serif or gradient.
-- Joins with ` · `, arrows `→` after every link, em-dash-heavy marketing lines.
+- Joins with ` · `, arrows `→` after every link, em-dash-heavy marketing lines. The ` · ` join is
+  a hard ban, also in wireframes (SKILL.md section 3, rule 11).
 - Emoji as icons or bullets (✨ 🚀 ⚡ ✅).
 - Words: seamless, effortless, unlock, elevate, supercharge, empower, revolutionise,
   "all-in-one", "at your fingertips", "built for the modern …".
@@ -61,7 +62,8 @@ what happens ("Approve 14 readings", not "Submit"); a deliberate scale (section 
 - Bento grids where the content is not of different sizes.
 - Everything centred; every section the same width, padding and rhythm.
 - Every section wrapped in a card; cards inside cards.
-- Callouts as cards with a thick coloured left border (`border-l-4`).
+- Callouts as cards with a thick coloured or dark left border (`border-l-4`,
+  `border-left: 3px`). Hard ban, also in grayscale wireframes (SKILL.md section 3, rule 11).
 - Alternating zig-zag image/text rows as the whole page structure.
 
 Instead: let the content and the task shape the layout — a table where data is tabular, a
